@@ -1,0 +1,21 @@
+{
+  "override_failed": "Échec du chargement des fichiers de remplacement. Vous restez au point d’attente.",
+  "refresh_denied": "Vous n’avez pas la permission d’exécuter refresh.",
+  "binding": "Recharger la dernière carte",
+  "usage": "Choisissez une carte avec /{command} <ressource>.",
+  "denied": "Vous ne pouvez pas recharger les cartes.",
+  "solo": "D’autres joueurs sont en ligne. Le mode solo bloque le rechargement.",
+  "invalid": "Indiquez le nom exact du dossier d’une carte autorisée.",
+  "inactive": "Carte introuvable ou arrêtée. Vérifiez le nom et démarrez la carte.",
+  "dependent": "Arrêtez d’abord la ressource qui dépend de cette carte.",
+  "busy": "Une carte est déjà en cours de rechargement.",
+  "cooldown": "Patientez avant de relancer le chargement.",
+  "unavailable": "Attendez le chargement de la carte et placez-vous à pied sur un sol stable.",
+  "loading": "Rechargement de {map}…",
+  "staging": "Zone temporaire indisponible. La carte reste active.",
+  "cancelled": "Rechargement interrompu. Vérifiez l’état de la ressource.",
+  "failed": "Échec du démarrage de {map}. Vérifiez la console avant de revenir.",
+  "timeout": "Redémarrage non confirmé. Vous restez dans la zone temporaire.",
+  "unsafe": "Zone de retour indisponible. Retour dans la zone temporaire.",
+  "success": "Carte {map} rechargée."
+}

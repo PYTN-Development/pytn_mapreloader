@@ -1,0 +1,21 @@
+{
+  "override_failed": "Vervangende mapbestanden laden mislukt. Je blijft op de tijdelijke locatie.",
+  "refresh_denied": "Je hebt geen toestemming om refresh uit te voeren.",
+  "binding": "Laatste map herladen",
+  "usage": "Kies een map met /{command} <resource>.",
+  "denied": "Je hebt geen toestemming om maps te herladen.",
+  "solo": "Er zijn andere spelers online. De solomodus blokkeert het herladen.",
+  "invalid": "Gebruik de exacte mapnaam van een toegestane resource.",
+  "inactive": "Map ontbreekt of is gestopt. Controleer de naam en start de map eerst.",
+  "dependent": "Stop eerst de draaiende resource die deze map nodig heeft.",
+  "busy": "Er wordt al een map herladen.",
+  "cooldown": "Wacht even voordat je opnieuw herlaadt.",
+  "unavailable": "Wacht tot de map is geladen en ga te voet op vaste grond staan.",
+  "loading": "{map} wordt herladen…",
+  "staging": "De tijdelijke locatie laadde niet. De map is blijven draaien.",
+  "cancelled": "Herladen onderbroken. Controleer de status van de resource.",
+  "failed": "{map} startte niet. Controleer de serverconsole voor je teruggaat.",
+  "timeout": "Herstart niet bevestigd. Je bent op de tijdelijke locatie gebleven.",
+  "unsafe": "De terugkeerlocatie is niet klaar. Je bent naar de tijdelijke locatie verplaatst.",
+  "success": "{map} is herladen."
+}

@@ -1,0 +1,21 @@
+{
+  "override_failed": "No se cargaron los reemplazos del mapa. Sigues en el punto de espera.",
+  "refresh_denied": "No tienes permiso para ejecutar refresh.",
+  "binding": "Recargar el último mapa",
+  "usage": "Elige un mapa con /{command} <recurso>.",
+  "denied": "No tienes permiso para recargar mapas.",
+  "solo": "Hay otros jugadores conectados. El modo individual impide la recarga.",
+  "invalid": "Usa el nombre exacto de la carpeta de un mapa permitido.",
+  "inactive": "El mapa no existe o está detenido. Comprueba el nombre e inícialo.",
+  "dependent": "Detén primero el recurso activo que depende de este mapa.",
+  "busy": "Ya se está recargando un mapa.",
+  "cooldown": "Espera un momento antes de volver a recargar.",
+  "unavailable": "Espera a que cargue el mapa y ponte de pie en suelo firme.",
+  "loading": "Recargando {map}…",
+  "staging": "La zona de espera no cargó. El mapa sigue activo.",
+  "cancelled": "Recarga interrumpida. Comprueba el estado del recurso.",
+  "failed": "{map} no se inició. Revisa la consola del servidor antes de volver.",
+  "timeout": "No se confirmó el reinicio. Sigues en la zona de espera.",
+  "unsafe": "El destino no está listo. Has vuelto a la zona de espera.",
+  "success": "Se recargó {map}."
+}

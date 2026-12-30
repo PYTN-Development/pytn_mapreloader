@@ -1,0 +1,21 @@
+{
+  "override_failed": "Kartendateien konnten nicht geladen werden. Du bleibst am Wartepunkt.",
+  "refresh_denied": "Du hast keine Berechtigung für den Befehl refresh.",
+  "binding": "Letzte Map neu laden",
+  "usage": "Map mit /{command} <resource> auswählen.",
+  "denied": "Du darfst keine Maps neu laden.",
+  "solo": "Andere Spieler sind online. Der Solomodus blockiert das Neuladen.",
+  "invalid": "Gib den genauen Ordnernamen einer zugelassenen Map ein.",
+  "inactive": "Map fehlt oder ist gestoppt. Namen prüfen und Map zuerst starten.",
+  "dependent": "Stoppe zuerst die laufende Ressource, die diese Map benötigt.",
+  "busy": "Eine Map wird bereits neu geladen.",
+  "cooldown": "Warte kurz, bevor du erneut lädst.",
+  "unavailable": "Warte, bis die Map geladen ist, und stelle dich auf festen Boden.",
+  "loading": "{map} wird neu geladen…",
+  "staging": "Ausweichort nicht geladen. Die Map läuft weiter.",
+  "cancelled": "Neuladen unterbrochen. Prüfe den Ressourcenstatus.",
+  "failed": "{map} ist nicht gestartet. Prüfe vor der Rückkehr die Serverkonsole.",
+  "timeout": "Neustart unbestätigt. Du bleibst am Ausweichort.",
+  "unsafe": "Ziel noch nicht bereit. Du bist wieder am Ausweichort.",
+  "success": "{map} wurde neu geladen."
+}
