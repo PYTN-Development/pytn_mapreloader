@@ -4,9 +4,9 @@ A standalone FiveM resource for reloading maps and MLOs on a development server.
 
 Your screen fades to black while the reloader moves you to a temporary outdoor location. A progress panel shows each step of the restart. Once the floor and interior are ready, you return to your original position and heading.
 
-**PYTN** · Creator and maintainer · [GitHub](https://github.com/PYTN-Development) · [Discord](https://discord.gg/pytn)
+**PYTN** · Creator and maintainer · [Showcase](PYTN-Map-Reloader.mp4) · [GitHub](https://github.com/PYTN-Development) · [Discord](https://discord.gg/pytn)
 
-[Installation](#installation) · [Map browser](map-browser.png) · [Documentation](DOCS.md) · [Changelog](#updates) · [License](LICENSE)
+[Installation](#installation) · [Map browser](map-browser.png) · [Documentation](DOCS.md) · [License](LICENSE)
 
 ## Installation
 
