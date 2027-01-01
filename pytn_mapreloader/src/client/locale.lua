@@ -22,7 +22,11 @@ for key, value in pairs(english) do
     end
 end
 
-function Translate(key, map)
+function GetTranslations()
+    return selected
+end
+
+function Translate(key, map, seconds, detail)
     local message = selected[key] or key
-    return (message:gsub('{(%w+)}', { command = Config.Command, map = map }))
+    return (message:gsub('{(%w+)}', { command = Config.Command, map = map, seconds = seconds, detail = detail }))
 end

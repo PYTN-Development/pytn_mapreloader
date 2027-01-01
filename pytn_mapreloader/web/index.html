@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Map Reloader</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <main hidden aria-labelledby="title">
+    <header>
+      <h1 id="title" data-label="ui_title"></h1>
+      <div id="keys">
+        <button id="unbind" data-label="ui_unbind" hidden></button>
+        <button id="keyToggle" aria-pressed="false">
+          <span id="keyPrompt" aria-live="polite"></span><b></b>
+        </button>
+      </div>
+      <button id="close" class="ghost">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M6 18 18 6"/></svg>
+      </button>
+    </header>
+    <div class="toolbar">
+      <nav>
+        <button data-view="all" data-label="ui_all"></button>
+        <button data-view="favorites" data-label="ui_favorites"></button>
+        <button data-view="recent" data-label="ui_recent"></button>
+      </nav>
+      <div class="filters">
+        <div class="search">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 5 5"/></svg>
+          <input id="search" autocomplete="off" spellcheck="false" maxlength="128">
+          <button hidden class="ghost" id="clear">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M6 18 18 6"/></svg>
+          </button>
+        </div>
+        <div id="creatorPicker">
+          <button id="creatorToggle" aria-expanded="false" aria-controls="creatorMenu">
+            <span data-label="ui_creator"></span>
+            <span id="creatorCount" hidden></span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </button>
+          <div id="creatorMenu" role="group" aria-labelledby="creatorToggle" hidden>
+            <button id="allCreators" data-label="ui_all_creators"></button>
+            <div id="creatorOptions"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <section>
+      <table aria-labelledby="title">
+        <colgroup><col class="star-column"><col><col class="info-column"><col class="status-column"><col class="reload-column"></colgroup>
+        <thead>
+          <tr>
+            <th></th>
+            <th scope="col">
+              <button data-sort="name">
+                <span data-label="ui_name"></span>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16m-7-7 7 7 7-7"/></svg>
+              </button>
+            </th>
+            <th></th>
+            <th scope="col">
+              <button data-sort="status">
+                <span data-label="ui_status"></span>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16m-7-7 7 7 7-7"/></svg>
+              </button>
+            </th>
+            <th scope="col" id="reload-column"></th>
+          </tr>
+        </thead>
+        <tbody id="rows"></tbody>
+      </table>
+      <div id="empty" hidden></div>
+    </section>
+    <div id="error" hidden>
+      <div class="dialog" role="alertdialog" aria-modal="true" aria-labelledby="errorTitle" aria-describedby="errorText">
+        <h2 id="errorTitle"></h2>
+        <p id="errorText"></p>
+        <button id="dismissError" data-label="ui_close"></button>
+      </div>
+    </div>
+  </main>
+  <aside hidden role="status">
+    <div><strong></strong><time></time></div>
+    <div class="track"><div></div></div>
+    <span></span><small></small>
+  </aside>
+  <template id="creatorOption">
+    <button role="checkbox">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5L19 7"/></svg>
+      <span></span>
+      <small></small>
+    </button>
+  </template>
+  <template id="mapDetails">
+    <tr class="details">
+      <td colspan="5">
+        <div class="summary">
+          <div class="files">
+            <h2></h2>
+            <dl></dl>
+          </div>
+          <div class="stats">
+            <h2></h2>
+            <dl></dl>
+          </div>
+        </div>
+        <small></small>
+      </td>
+    </tr>
+  </template>
+  <template id="row">
+    <tr>
+      <td><button class="ghost favorite"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.1 6.35L22 9.36l-5 4.85L18.2 21 12 17.76 5.8 21 7 14.21 2 9.36l6.9-1.01Z"/></svg></button></td>
+      <td><strong></strong><small></small></td>
+      <td><button class="ghost info"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-9v.4"/></svg></button></td>
+      <td><span class="status"></span></td>
+      <td>
+        <button class="reload">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4v6h6M3 10a9 9 0 1 1 1 7"/></svg>
+          <svg class="clock" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 2"/></svg>
+          <span></span>
+        </button>
+      </td>
+    </tr>
+  </template>
+</body>
+</html>
